@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "nome": "KIKKO Classico N°1",
+    "categoria": "Arabica",
+    "prezzo": 14.50,
+    "disponibile": true,
+    "immagine": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=600&q=80",
+    "descrizioneBreve": "100% Arabica lavata con note di cioccolato fondente e nocciola tostata.",
+    "descrizioneEstesa": "La nostra miscela firma torrefatta lentamente da CREMA. Chicchi selezionati da Brasile e Colombia per un espresso equilibrato, dolce e persistente.",
+    "etichettaOpzione": "Tipo di macinatura",
+    "opzioni": ["In Grani (250g)", "Macinato Moka (250g)", "Macinato Espresso (250g)", "Macinato Filtro (250g)"]
+  },
+  {
+    "id": 2,
+    "nome": "KIKKO Etiopia Yirgacheffe",
+    "categoria": "Arabica",
+    "prezzo": 18.90,
+    "disponibile": true,
+    "immagine": "https://images.unsplash.com/photo-1587734195503-904fca47e0e9?auto=format&fit=crop&w=600&q=80",
+    "descrizioneBreve": "Monorigine floreale con sentori agrumati di bergamotto e gelsomino.",
+    "descrizioneEstesa": "Coltivato oltre i 2.000 metri in Etiopia. Tostatura chiara ideale per esaltare la naturale acidità fresca e gli aromi floreali.",
+    "etichettaOpzione": "Tipo di macinatura",
+    "opzioni": ["In Grani (250g)", "Macinato Filtro / V60 (250g)", "Macinato Moka (250g)"]
+  },
+  {
+    "id": 3,
+    "nome": "KIKKO Fuoco Nero",
+    "categoria": "Robusta",
+    "prezzo": 12.00,
+    "disponibile": true,
+    "immagine": "https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?auto=format&fit=crop&w=600&q=80",
+    "descrizioneBreve": "100% Robusta indiana Kaapi Royale: corpo intenso, crema densa e zero acidità.",
+    "descrizioneEstesa": "Pensato per chi cerca la carica del vero bar italiano. Note di cacao amaro, spezie e legno tostato con una crema color nocciola spessa e vellutata.",
+    "etichettaOpzione": "Tipo di macinatura",
+    "opzioni": ["In Grani (250g)", "Macinato Moka (250g)", "Macinato Espresso (250g)"]
+  },
+  {
+    "id": 4,
+    "nome": "KIKKO Crema Bar 70/30",
+    "categoria": "Robusta",
+    "prezzo": 13.50,
+    "disponibile": true,
+    "immagine": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80",
+    "descrizioneBreve": "70% Arabica brasiliana e 30% Robusta lavata per la colazione perfetta.",
+    "descrizioneEstesa": "Il bilanciamento quotidiano firmato CREMA: la dolcezza del caramello incontra la corposità della Robusta, ideale anche con il latte.",
+    "etichettaOpzione": "Tipo di macinatura",
+    "opzioni": ["In Grani (500g)", "Macinato Moka (500g)", "Macinato Espresso (500g)"]
+  },
+  {
+    "id": 5,
+    "nome": "KIKKO Deca ad Acqua",
+    "categoria": "Arabica",
+    "prezzo": 15.80,
+    "disponibile": false,
+    "immagine": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80",
+    "descrizioneBreve": "Decaffeinato naturale Swiss Water Process, senza solventi chimici.",
+    "descrizioneEstesa": "Tutto il gusto pieno dell'Arabica sudamericana senza caffeina. Note morbide di biscotto e mandorla dolce, perfetto anche la sera.",
+    "etichettaOpzione": "Tipo di macinatura",
+    "opzioni": ["In Grani (250g)", "Macinato Moka (250g)"]
+  },
+  {
+    "id": 6,
+    "nome": "Dripper Ceramica KIKKO V60",
+    "categoria": "Accessori",
+    "prezzo": 24.00,
+    "disponibile": true,
+    "immagine": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=600&q=80",
+    "descrizioneBreve": "Cono per estrazione pour-over in ceramica artigianale con scanalature a spirale.",
+    "descrizioneEstesa": "Mantiene costante la temperatura dell'acqua durante l'infusione. Include misurino dosatore coordinato e 40 filtri in carta non sbiancata.",
+    "etichettaOpzione": "Dimensione",
+    "opzioni": ["01 (1-2 tazze)", "02 (1-4 tazze)"]
+  },
+  {
+    "id": 7,
+    "nome": "Macinacaffè Manuale Acciaio",
+    "categoria": "Accessori",
+    "prezzo": 58.00,
+    "disponibile": true,
+    "immagine": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=600&q=80",
+    "descrizioneBreve": "Macine coniche in acciaio inox con 24 scatti di regolazione micrometrica.",
+    "descrizioneEstesa": "Corpo in alluminio satinato nero opaco. Permette di passare in pochi secondi dalla macinatura fine per espresso a quella grossa per French Press.",
+    "etichettaOpzione": "Finitura",
+    "opzioni": ["Nero Carbone", "Rame Spazzolato"]
+  },
+  {
+    "id": 8,
+    "nome": "Bollitore Collo di Cigno",
+    "categoria": "Accessori",
+    "prezzo": 42.00,
+    "disponibile": true,
+    "immagine": "https://images.unsplash.com/photo-1522992319-0365e5f11656?auto=format&fit=crop&w=600&q=80",
+    "descrizioneBreve": "Bollitore in acciaio inox da 800ml con termometro integrato sul coperchio.",
+    "descrizioneEstesa": "Beccuccio sottile per un controllo millimetrico del flusso d'acqua sul letto di caffè. Compatibile con induzione, gas ed elettrico.",
+    "etichettaOpzione": "Capacità",
+    "opzioni": ["800 ml Standard", "1000 ml Barista"]
+  },
+  {
+    "id": 9,
+    "nome": "Box Degustazione Mensile",
+    "categoria": "Abbonamenti",
+    "prezzo": 34.90,
+    "disponibile": true,
+    "immagine": "https://images.unsplash.com/photo-1610632380989-680fe40816c6?auto=format&fit=crop&w=600&q=80",
+    "descrizioneBreve": "3 sacchetti da 250g di micro-lotti appena tostati spediti ogni mese a casa tua.",
+    "descrizioneEstesa": "Include schede sensoriali di degustazione firmate dai mastri tostatore di CREMA. Disdici o metti in pausa in qualsiasi momento con un click.",
+    "etichettaOpzione": "Preferenza invio",
+    "opzioni": ["Tutto in Grani", "Macinato Moka", "Macinato Espresso", "Macinato Filtro"]
+  },
+  {
+    "id": 10,
+    "nome": "Abbonamento Ufficio & Studio",
+    "categoria": "Abbonamenti",
+    "prezzo": 54.00,
+    "disponibile": true,
+    "immagine": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80",
+    "descrizioneBreve": "2 kg al mese della tua miscela KIKKO preferita con spedizione prioritaria inclusa.",
+    "descrizioneEstesa": "Pensato per chi non vuole mai restare senza caffè di qualità. Tostatura su ordinazione 24 ore prima della spedizione.",
+    "etichettaOpzione": "Miscela inclusa",
+    "opzioni": ["Classico N°1 (In Grani)", "Crema Bar 70/30 (In Grani)", "Fuoco Nero (In Grani)"]
+  }
+]
