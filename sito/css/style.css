@@ -684,3 +684,92 @@ body {
     gap: 0;
   }
 }
+
+
+/* Logo Header */
+.header-logo {
+  height: 52px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+  border-radius: 6px;
+  background-color: var(--bg-cream);
+  padding: 2px;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+/* Bottone carrello migliorato */
+.cart-btn {
+  background-color: var(--roast-brown);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #fff;
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Stili Intro Card */
+.intro-badge {
+  display: inline-block;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  color: var(--copper-accent);
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+
+.intro-icon-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.intro-num {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--copper-accent);
+  opacity: 0.8;
+}
+
+.intro-icon {
+  font-size: 1.6rem;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+
+.btn-secondary:hover {
+  background-color: rgba(255,255,255,0.15);
+}
+
+.footer-logo {
+  height: 70px;
+  width: auto;
+  margin: 0 auto 1rem;
+  display: block;
+  border-radius: 6px;
+  background-color: var(--bg-cream);
+  padding: 4px;
+}
