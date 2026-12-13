@@ -11,18 +11,18 @@
   <!-- HEADER -->
   <header class="header">
     <div class="container header-content">
-      <a href="#" class="logo">
-        <span class="logo-main">KIKKO</span>
-        <span class="logo-sub">by CREMA</span>
+      <a href="#" class="logo-link" aria-label="KIKKO by CREMA Home">
+        <img src="img/logo.jpg" alt="KIKKO by CREMA Logo" class="header-logo">
       </a>
 
       <nav class="nav-links">
+        <a href="#chi-siamo">Chi Siamo</a>
         <a href="#catalogo">Catalogo</a>
-        <a href="#chi-siamo">La Torrefazione</a>
       </nav>
 
       <button id="open-cart-btn" class="cart-btn" aria-label="Apri carrello">
-        <span>Carrello</span>
+        <span class="cart-icon">🛒</span>
+        <span class="cart-text">Carrello</span>
         <span id="cart-badge" class="cart-badge">0</span>
       </button>
     </div>
@@ -33,16 +33,67 @@
     <div class="container hero-content">
       <span class="hero-tag">Torrefazione Artigianale</span>
       <h1>Il carattere autentico dello Specialty Coffee.</h1>
-      <p>Chicchi selezionati eticamente e tostati lentamente in piccoli lotti da <strong>CREMA</strong>. Spedizione gratuita per ordini superiori a 50€.</p>
-      <a href="#catalogo" class="btn btn-primary">Scopri le miscele KIKKO</a>
+      <p>Chicchi selezionati eticamente e tostati lentamente in piccoli lotti da <strong>CREMA</strong>. Spedizione gratuita sopra i 50€.</p>
+      <div class="hero-buttons">
+        <a href="#catalogo" class="btn btn-primary">Esplora il Catalogo</a>
+        <a href="#chi-siamo" class="btn btn-secondary">La Nostra Filosofia</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEZIONE INTRODUTTIVA: CHI SIAMO, COSA FACCIAMO, PERCHÉ -->
+  <section id="chi-siamo" class="brand-intro">
+    <div class="container">
+      <div class="intro-header">
+        <span class="intro-badge">La Nostra Identità</span>
+        <h2>Chi siamo, cosa facciamo e perché nasce KIKKO</h2>
+        <p class="intro-lead">
+          Dietro ogni chicco c'è la passione artigianale di <strong>CREMA</strong>, una micro-torrefazione indipendente nata per restituire dignità, tracciabilità e freschezza al caffè quotidiano.
+        </p>
+      </div>
+
+      <div class="intro-grid">
+        <article class="intro-card">
+          <div class="intro-icon-wrapper">
+            <span class="intro-num">01</span>
+            <span class="intro-icon">☕</span>
+          </div>
+          <h3>Chi Siamo</h3>
+          <p>
+            Siamo <strong>CREMA</strong>, un team affiatato di artigiani della tostatura e assaggiatori certificati. Abbiamo ideato la linea <strong>KIKKO</strong> per portare la cultura dello Specialty Coffee nelle case di chi ama il caffè vero, non industriale.
+          </p>
+        </article>
+
+        <article class="intro-card">
+          <div class="intro-icon-wrapper">
+            <span class="intro-num">02</span>
+            <span class="intro-icon">🔥</span>
+          </div>
+          <h3>Cosa Facciamo</h3>
+          <p>
+            Selezioniamo micro-lotti di Arabica e Robusta pregiate direttamente dalle comunità di origine. Tostiamo in piccoli lotti con curve personalizzate e maciniamo su misura per il tuo metodo di estrazione (Moka, Espresso, Filtro).
+          </p>
+        </article>
+
+        <article class="intro-card">
+          <div class="intro-icon-wrapper">
+            <span class="intro-num">03</span>
+            <span class="intro-icon">🌱</span>
+          </div>
+          <h3>Perché lo Facciamo</h3>
+          <p>
+            Perché crediamo che il caffè sia un'esperienza e un diritto etico. Rifiutiamo le tostature industriali eccessive per svelare i veri profumi d'origine, garantendo trasparenza, compensi equi ai produttori e freschezza assoluta.
+          </p>
+        </article>
+      </div>
     </div>
   </section>
 
   <!-- CATALOGO & FILTRI -->
   <main id="catalogo" class="container main-section">
     <div class="section-header">
-      <h2>Le Nostre Selezioni</h2>
-      <p id="results-count">Caricamento catalogo...</p>
+      <h2>Le Nostre Selezioni KIKKO</h2>
+      <p id="results-count">Caricamento in corso...</p>
     </div>
 
     <!-- BARRA FILTRI E RICERCA -->
@@ -68,36 +119,16 @@
       </div>
     </section>
 
-    <!-- GRIGLIA PRODOTTI DINAMICA -->
+    <!-- GRIGLIA PRODOTTI DINAMICA (GESTITA DA JS) -->
     <div id="products-grid" class="products-grid"></div>
   </main>
-
-  <!-- SEZIONE BRAND -->
-  <section id="chi-siamo" class="brand-story">
-    <div class="container story-grid">
-      <div>
-        <span class="hero-tag">La Nostra Filosofia</span>
-        <h2>Tostiamo solo su ordinazione.</h2>
-        <p>Ogni confezione di <strong>KIKKO</strong> nasce nei laboratori di <strong>CREMA</strong> seguendo curve di tostatura dedicate a ogni singola origine, per preservare gli oli essenziali e l'aroma fresco fino alla tua tazzina.</p>
-      </div>
-      <div class="story-highlights">
-        <div class="highlight-card">
-          <strong>100% Tracciabile</strong>
-          <span>Micro-lotti selezionati direttamente dai coltivatori.</span>
-        </div>
-        <div class="highlight-card">
-          <strong>Macinatura Fresca</strong>
-          <span>Macinato al momento per Moka, Espresso o Filtro.</span>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer-content">
+      <img src="img/logo.jpg" alt="KIKKO by CREMA Logo" class="footer-logo">
       <p><strong>KIKKO</strong> — Un brand di <strong>CREMA Torrefazione Artigianale</strong></p>
-      <p class="footer-note">Progetto E-Commerce 5ª Informatica</p>
+      <p class="footer-note">Progetto E-Commerce Classe 5ª Informatica • GPOI • Prof.ssa Villani e Anna de Vincentiis</p>
     </div>
   </footer>
 
