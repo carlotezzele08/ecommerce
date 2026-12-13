@@ -11,18 +11,18 @@
   <!-- HEADER -->
   <header class="header">
     <div class="container header-content">
-      <a href="#" class="logo">
-        <span class="logo-main">KIKKO</span>
-        <span class="logo-sub">by CREMA</span>
+      <a href="#" class="logo-link" aria-label="KIKKO by CREMA Home">
+        <img src="img/logo.png" alt="KIKKO by CREMA Logo" class="header-logo">
       </a>
 
       <nav class="nav-links">
+        <a href="#chi-siamo">Chi Siamo</a>
         <a href="#catalogo">Catalogo</a>
-        <a href="#chi-siamo">La Torrefazione</a>
       </nav>
 
       <button id="open-cart-btn" class="cart-btn" aria-label="Apri carrello">
-        <span>Carrello</span>
+        <span class="cart-icon">🛒</span>
+        <span class="cart-text">Carrello</span>
         <span id="cart-badge" class="cart-badge">0</span>
       </button>
     </div>
@@ -33,16 +33,70 @@
     <div class="container hero-content">
       <span class="hero-tag">Torrefazione Artigianale</span>
       <h1>Il carattere autentico dello Specialty Coffee.</h1>
-      <p>Chicchi selezionati eticamente e tostati lentamente in piccoli lotti da <strong>CREMA</strong>. Spedizione gratuita per ordini superiori a 50€.</p>
-      <a href="#catalogo" class="btn btn-primary">Scopri le miscele KIKKO</a>
+      <p>Chicchi selezionati eticamente e tostati lentamente in piccoli lotti da <strong>CREMA</strong>. Spedizione gratuita sopra i 50€.</p>
+      <div class="hero-buttons">
+        <a href="#catalogo" class="btn btn-primary">Esplora il Catalogo</a>
+        <a href="#chi-siamo" class="btn btn-secondary">La Nostra Filosofia</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEZIONE INTRODUTTIVA: CHI SIAMO, COSA FACCIAMO, PERCHÉ -->
+  <section id="chi-siamo" class="brand-editorial">
+    <div class="container editorial-grid">
+      
+      <!-- COLONNA SINISTRA: TESTO E PILASTRI -->
+      <div class="editorial-content">
+        <span class="editorial-kicker">La Torrefazione • Manifesto CREMA</span>
+        <h2>L’arte della tostatura lenta, dalla piantagione alla tazza.</h2>
+        
+        <p class="editorial-lead">
+          <strong>KIKKO</strong> nasce nei laboratori di <strong>CREMA</strong> con un obiettivo preciso: superare la standardizzazione del caffè industriale per restituire a ogni chicco la sua identità botanica e territoriale.
+        </p>
+
+        <p class="editorial-text">
+          Collaboriamo direttamente con piccole cooperative agricole selezionate, importando esclusivamente raccolti tracciabili di Arabica e Robusta lavate. Ogni micro-lotto viene tostato artigianalmente in piccoli batch e macinato solo al momento dell'ordine, preservando intatti gli oli essenziali e le note aromatiche naturali.
+        </p>
+
+        <blockquote class="editorial-quote">
+          «Non cerchiamo il caffè perfetto in astratto, ma la curva di tostatura capace di raccontare la storia di ogni singolo raccolto.»
+          <footer>— Il Team di Tostatura CREMA</footer>
+        </blockquote>
+
+        <div class="editorial-pillars">
+          <div class="pillar-item">
+            <h4>01. Filiera Diretta ed Etica</h4>
+            <p>Acquisto trasparente sopra le quotazioni di borsa per garantire sostenibilità reale ai coltivatori.</p>
+          </div>
+          <div class="pillar-item">
+            <h4>02. Tostatura su Ordinazione</h4>
+            <p>Nessun magazzino stagnante: tostiamo e spediamo entro 48 ore per garantire la massima freschezza.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- COLONNA DESTRA: IMMAGINE E BADGE QUALITÀ -->
+      <div class="editorial-visual">
+        <div class="visual-frame">
+          <img 
+            src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=85" 
+            alt="Tostatura artigianale chicchi di caffè CREMA"
+          >
+        </div>
+        <div class="editorial-badge-card">
+          <span class="badge-metric">100%</span>
+          <span class="badge-label">Micro-lotti tracciati e macinati al momento per Moka, Espresso e Filtro.</span>
+        </div>
+      </div>
+
     </div>
   </section>
 
   <!-- CATALOGO & FILTRI -->
   <main id="catalogo" class="container main-section">
     <div class="section-header">
-      <h2>Le Nostre Selezioni</h2>
-      <p id="results-count">Caricamento catalogo...</p>
+      <h2>Le Nostre Selezioni KIKKO</h2>
+      <p id="results-count">Caricamento in corso...</p>
     </div>
 
     <!-- BARRA FILTRI E RICERCA -->
@@ -68,36 +122,16 @@
       </div>
     </section>
 
-    <!-- GRIGLIA PRODOTTI DINAMICA -->
+    <!-- GRIGLIA PRODOTTI DINAMICA (GESTITA DA JS) -->
     <div id="products-grid" class="products-grid"></div>
   </main>
-
-  <!-- SEZIONE BRAND -->
-  <section id="chi-siamo" class="brand-story">
-    <div class="container story-grid">
-      <div>
-        <span class="hero-tag">La Nostra Filosofia</span>
-        <h2>Tostiamo solo su ordinazione.</h2>
-        <p>Ogni confezione di <strong>KIKKO</strong> nasce nei laboratori di <strong>CREMA</strong> seguendo curve di tostatura dedicate a ogni singola origine, per preservare gli oli essenziali e l'aroma fresco fino alla tua tazzina.</p>
-      </div>
-      <div class="story-highlights">
-        <div class="highlight-card">
-          <strong>100% Tracciabile</strong>
-          <span>Micro-lotti selezionati direttamente dai coltivatori.</span>
-        </div>
-        <div class="highlight-card">
-          <strong>Macinatura Fresca</strong>
-          <span>Macinato al momento per Moka, Espresso o Filtro.</span>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer-content">
+      <img src="img/logo.png" alt="KIKKO by CREMA Logo" class="footer-logo">
       <p><strong>KIKKO</strong> — Un brand di <strong>CREMA Torrefazione Artigianale</strong></p>
-      <p class="footer-note">Progetto E-Commerce 5ª Informatica</p>
+      <p class="footer-note">Progetto E-Commerce Classe 5ª Informatica • GPOI • Prof.ssa Villani e Anna de Vincentiis</p>
     </div>
   </footer>
 
