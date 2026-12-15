@@ -3,7 +3,7 @@
 E-commerce di **KIKKO**, caffè specialty selezionato e tostato in piccoli lotti, solo su ordinazione.
 
 Progetto di GPOI (classe 5ª Informatica) realizzato dall'agenzia **Crema** su commissione della
-**Prof.ssa Valentina Villani** e di **Miriam Sutera**.
+**Prof.ssa Valentina Villani** e di **Anna De Vincentiis**.
 
 > In sviluppo: consegna prevista entro il 9 dicembre 2026.
 
